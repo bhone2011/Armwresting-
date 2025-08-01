@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Armwrestling Program</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: #333;
+            color: #fff;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 2rem 0;
+        }
+        .page {
+            display: none;
+        }
+        .page.active {
+            display: block;
+        }
+        h1, h2 {
+            color: #333;
+        }
+        .nav-buttons {
+            text-align: center;
+            margin-top: 2rem;
+            padding: 1rem;
+            background: #333;
+        }
+        .nav-buttons button {
+            padding: 0.5rem 1rem;
+            margin: 0 0.5rem;
+            background: #f4f4f4;
+            border: none;
+            cursor: pointer;
+        }
+        .exercise-list {
+            margin-left: 2rem;
+        }
+        .exercise {
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: #fff;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Armwrestling Program (လွယ်အိတ်ဖြင့်လေ့ကျင့်ခန်းများ)</h1>
+    </header>
+
+    <div class="container">
+        <!-- Page 1: About Armwrestling -->
+        <div id="page1" class="page active">
+            <h2>Armwrestling အကြောင်း</h2>
+            <p>Armwrestling သည် လက်မောင်းအားကစားတစ်မျိုးဖြစ်ပြီး နှစ်ဦးနှစ်ဖက် လက်မောင်းအားယှဉ်ပြိုင်ကြသည့် အားကစားနည်းတစ်ခုဖြစ်သည်။ ဤအားကစားနည်းတွင် လက်ကောက်ဝတ်၊ လက်မောင်းနှင့် ပခုံးကြွက်သားများ၏ အားကောင်းမှုအပြင် နည်းဗျူဟာများလည်း အရေးကြီးပါသည်။</p>
+            
+            <p>ဤအစီအစဉ်တွင် လွယ်အိတ်ဖြင့်သာ ပြုလုပ်နိုင်သော လေ့ကျင့်ခန်းများကိုသာ ဖော်ပြထားပါသည်။ အိမ်တွင်လွယ်ကူစွာ လေ့ကျင့်နိုင်ပြီး အထူးပစ္စည်းများ မလိုအပ်ပါ။</p>
+        </div>
+
+        <!-- Page 2: Basic Techniques -->
+        <div id="page2" class="page">
+            <h2>အခြေခံအားလှဲနည်း</h2>
+            <p>Armwrestling တွင် အခြေခံနည်းလမ်း (၃) မျိုးရှိပါသည်။ နည်းလမ်းတစ်ခုစီသည် မတူညီသော အားသုံးနည်းများနှင့် ကြွက်သားအုပ်စုများကို အသုံးပြုပါသည်။</p>
+            
+            <div class="exercise">
+                <h3>1. Toproll</h3>
+                <p>လက်ချောင်းများနှင့် လက်ကောက်ဝတ်အားကို အဓိကအသုံးပြုပါသည်။ ပြိုင်ဘက်လက်၏ အပေါ်ပိုင်းကို ထိန်းချုပ်ရန် ကြိုးစားပြီး လက်ကောက်ဝတ်ကို ကွေးကာ အားနှိပ်ချပါသည်။</p>
+            </div>
+            
+            <div class="exercise">
+                <h3>2. Hook</h3>
+                <p>ပြိုင်ဘက်လက်နှင့် ချိတ်ကာ အတွင်းဘက်သို့ ဆွဲယူခြင်းဖြစ်သည်။ biceps နှင့် လက်မောင်းအတွင်းပိုင်း ကြွက်သားများကို အဓိကအသုံးပြုပါသည်။</p>
+            </div>
+            
+            <div class="exercise">
+                <h3>3. Press</h3>
+                <p>လက်မောင်းအားကို အသုံးပြုကာ ပြိုင်ဘက်လက်ကို အောက်သို့ တိုက်ရိုက်နှိပ်ချခြင်းဖြစ်သည်။ triceps နှင့် ရင်အုပ်ကြွက်သားများကို အဓိကအသုံးပြုပါသည်။</p>
+            </div>
+        </div>
+
+        <!-- Page 3: Toproll Training -->
+        <div id="page3" class="page">
+            <h2>Toproll လေ့ကျင့်နည်း (လွယ်အိတ်ဖြင့်)</h2>
+            <p>လွယ်အိတ်ဖြင့်ပြုလုပ်နိုင်သော Toproll လေ့ကျင့်ခန်းများ:</p>
+            
+            <div class="exercise-list">
+                <div class="exercise">
+                    <h3>1. Backpack Wrist Curl</h3>
+                    <p>လွယ်အိတ်ကို လက်ဖြင့်ကိုင်ပြီး ခုံအစွန်းတွင် လက်ကို ချထားကာ လက်ကောက်ဝတ်ကို အပေါ်သို့ ကွေးပါ။ 4 ကျော့၊ ကျော့တစ်ကျော့လျှင် 12 ကြိမ်ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSA4axhB/">Wrist Curl နမူနာ</a></p>
+                </div>
+                
+                <div class="exercise">
+                    <h3>2. Backpack Finger Curl</h3>
+                    <p>လွယ်အိတ်ကို လက်ချောင်းများဖြင့်သာ ကိုင်ပြီး လက်ချောင်းများကို ကွေးညွှတ်ပါ။ 4 ကျော့၊ ကျော့တစ်ကျော့လျှင် 12 ကြိမ်ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSA4pLur/">Finger Curl နမူနာ</a></p>
+                </div>
+                
+                <div class="exercise">
+                    <h3>3. Backpack Pronation</h3>
+                    <p>လွယ်အိတ်ကို ကိုင်ပြီး လက်ဖဝါးကို အပေါ်မှအောက်သို့ လှန်ခြင်းလေ့ကျင့်ခန်း။ 4 ကျော့၊ ကျော့တစ်ကျော့လျှင် 12 ကြိမ်ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSA4wC74/">Pronation နမူနာ</a></p>
+                </div>
+                
+                <div class="exercise">
+                    <h3>4. Backpack Wrist Roller</h3>
+                    <p>တုတ်တစ်ချောင်းတွင် ကြိုးချည်ပြီး လွယ်အိတ်ကို ချိတ်ဆွဲပါ။ လက်ကောက်ဝတ်လှည့်ခြင်းဖြင့် အပေါ်သို့ လှိမ့်တင်ပါ။ 4 ကျော့ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSA4WTaX/">Wrist Roller နမူနာ</a></p>
+                </div>
+                
+                <div class="exercise">
+                    <h3>5. Backpack Static Hold</h3>
+                    <p>လွယ်အိတ်ကို ကိုင်ပြီး လက်ကောက်ဝတ်ကို 90 ဒီဂရီတွင် 30 စက္ကန့်ထိန်းပါ။ 4 ကျော့ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSAXVb9e/">Static Hold နမူနာ</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 4: Hook Training -->
+        <div id="page4" class="page">
+            <h2>Hook လေ့ကျင့်နည်း (လွယ်အိတ်ဖြင့်)</h2>
+            <p>လွယ်အိတ်ဖြင့်ပြုလုပ်နိုင်သော Hook လေ့ကျင့်ခန်းများ:</p>
+            
+            <div class="exercise-list">
+                <div class="exercise">
+                    <h3>1. Backpack Hammer Curl</h3>
+                    <p>လွယ်အိတ်ကို လက်နှစ်ဖက်ဖြင့် ကိုင်ပြီး လက်မောင်းကွေးပါ။ 4 ကျော့၊ ကျော့တစ်ကျော့လျှင် 12 ကြိမ်ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSAVLuhj/">Hammer Curl နမူနာ</a></p>
+                </div>
+                
+                <div class="exercise">
+                    <h3>2. Backpack Isometric Hold</h3>
+                    <p>လွယ်အိတ်ကို ကိုင်ပြီး 90 ဒီဂရီတွင် 30 စက္ကန့်ထိန်းပါ။ 4 ကျော့ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSAqMwYA/">Isometric Hold နမူနာ</a></p>
+                </div>
+                
+                <div class="exercise">
+                    <h3>3. Backpack Towel Grip Curl</h3>
+                    <p>လွယ်အိတ်ကို အဝတ်စဖြင့် ချိတ်ပြီး လက်မောင်းကွေးပါ။ 4 ကျော့၊ ကျော့တစ်ကျော့လျှင် 12 ကြိမ်ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSAqY9nn/">Towel Grip နမူနာ</a></p>
+                </div>
+                
+                <div class="exercise">
+                    <h3>4. Backpack Reverse Curl</h3>
+                    <p>လွယ်အိတ်ကို လက်ဖဝါးအောက်မှကိုင်ပြီး လက်မောင်းကွေးပါ။ 4 ကျော့၊ ကျော့တစ်ကျော့လျှင် 12 ကြိမ်ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSAqbCeN/">Reverse Curl နမူနာ</a></p>
+                </div>
+                
+                <div class="exercise">
+                    <h3>5. Backpack Wrist Flexion</h3>
+                    <p>လွယ်အိတ်ကို ကိုင်ပြီး လက်ကောက်ဝတ်ကို အပေါ်သို့ ကွေးပါ။ 4 ကျော့၊ ကျော့တစ်ကျော့လျှင် 12 ကြိမ်ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSAqQ6gE/">Wrist Flexion နမူနာ</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 5: Press Training -->
+        <div id="page5" class="page">
+            <h2>Press လေ့ကျင့်နည်း (လွယ်အိတ်ဖြင့်)</h2>
+            <p>လွယ်အိတ်ဖြင့်ပြုလုပ်နိုင်သော Press လေ့ကျင့်ခန်းများ:</p>
+            
+            <div class="exercise-list">
+                <div class="exercise">
+                    <h3>1. Backpack Triceps Extension</h3>
+                    <p>လွယ်အိတ်ကို လက်နှစ်ဖက်ဖြင့် ကိုင်ပြီး ခေါင်းနောက်သို့ ချပြီး ပြန်မတင်ပါ။ 4 ကျော့၊ ကျော့တစ်ကျော့လျှင် 12 ကြိမ်ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSAbduYW/">Triceps Extension နမူနာ</a></p>
+                </div>
+                
+                <div class="exercise">
+                    <h3>2. Backpack Close Grip Push Up</h3>
+                    <p>လွယ်အိတ်ကို ကျောပေါ်တင်ပြီး လက်နှစ်ဖက်ကို နီးကပ်စွာထားကာ ဒိုက်ထိုးပါ။ 4 ကျော့၊ ကျော့တစ်ကျော့လျှင် 12 ကြိမ်ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSAbDxu5/">Close Grip Push Up နမူနာ</a></p>
+                </div>
+                
+                <div class="exercise">
+                    <h3>3. Backpack Overhead Press</h3>
+                    <p>လွယ်အိတ်ကို လက်နှစ်ဖက်ဖြင့် ကိုင်ပြီး ခေါင်းအပေါ်သို့ တွန်းတင်ပါ။ 4 ကျော့၊ ကျော့တစ်ကျော့လျှင် 12 ကြိမ်ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSAbqnsH/">Overhead Press နမူနာ</a></p>
+                </div>
+                
+                <div class="exercise">
+                    <h3>4. Backpack Bench Press</h3>
+                    <p>ကြမ်းပြင်ပေါ်တွင် လှဲပြီး လွယ်အိတ်ကို လက်နှစ်ဖက်ဖြင့် ကိုင်ကာ အပေါ်အောက်လှုပ်ရှားပါ။ 4 ကျော့၊ ကျော့တစ်ကျော့လျှင် 12 ကြိမ်ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSAbfvjc/">Bench Press နမူနာ</a></p>
+                </div>
+                
+                <div class="exercise">
+                    <h3>5. Backpack Triceps Kickback</h3>
+                    <p>ဒူးကွေးပြီး ကိုယ်ကိုကုန်းကာ လွယ်အိတ်ကို လက်တစ်ဖက်ဖြင့် ကိုင်ပြီး လက်မောင်းကို နောက်သို့ ဆန့်ထုတ်ပါ။ 4 ကျော့၊ ကျော့တစ်ကျော့လျှင် 12 ကြိမ်ပြုလုပ်ပါ။</p>
+                    <p><a href="https://vt.tiktok.com/ZSSAbm8Pe/">Triceps Kickback နမူနာ</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="nav-buttons">
+        <button onclick="showPage(1)">Armwrestling အကြောင်း</button>
+        <button onclick="showPage(2)">အခြေခံအားလှဲနည်း</button>
+        <button onclick="showPage(3)">Toproll လေ့ကျင့်နည်း</button>
+        <button onclick="showPage(4)">Hook လေ့ကျင့်နည်း</button>
+        <button onclick="showPage(5)">Press လေ့ကျင့်နည်း</button>
+    </div>
+
+    <script>
+        function showPage(pageNumber) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected page
+            document.getElementById(`page${pageNumber}`).classList.add('active');
+        }
+    </script>
+</body>
+</html>
